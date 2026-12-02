@@ -1,0 +1,316 @@
+body {
+    background-color: #f5f6f8;
+    color: #1f2630;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex-grow: 1;
+}
+
+/* Textos y colores */
+.texto-rojo {
+    color: #c8372d;
+}
+
+.enlace-rojo {
+    color: #c8372d;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.titulo-pagina {
+    font-size: 40px;
+    font-weight: bold;
+    line-height: 1.15;
+}
+
+.etiqueta {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6b7380;
+    margin: 0;
+}
+
+.etiqueta-roja {
+    color: #c8372d;
+}
+
+/* Barra superior */
+.barra-superior {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e5ea;
+}
+
+.logo {
+    width: 34px;
+    height: 34px;
+}
+
+.logo-grande {
+    width: 72px;
+    height: 72px;
+}
+
+.subtitulo-marca {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #6b7380;
+    margin: 0;
+}
+
+/* Pie de página */
+.pie-pagina {
+    background-color: #ffffff;
+    border-top: 1px solid #e2e5ea;
+    font-size: 12px;
+    color: #6b7380;
+}
+
+/* Botones */
+.boton-rojo {
+    background-color: #c8372d;
+    color: #ffffff;
+    border: 1px solid #c8372d;
+    border-radius: 8px;
+}
+
+.boton-rojo:hover,
+.boton-rojo:active {
+    background-color: #b0302a;
+    border-color: #b0302a;
+    color: #ffffff;
+}
+
+.boton-suave {
+    background-color: #fdeeed;
+    color: #c8372d;
+    border: 1px solid #f0a9a4;
+    border-radius: 8px;
+}
+
+.boton-suave:hover {
+    background-color: #fbdcda;
+    border-color: #f0a9a4;
+    color: #c8372d;
+}
+
+.boton-grande {
+    padding: 16px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Tarjeta del formulario */
+.tarjeta {
+    background-color: #ffffff;
+    border: 1px solid #e2e5ea;
+    border-radius: 12px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.form-label {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.form-control:focus {
+    border-color: #c8372d;
+    box-shadow: 0 0 0 3px rgba(200, 55, 45, 0.15);
+}
+
+/* Páginas de bienvenida y en proceso */
+.bienvenida {
+    max-width: 560px;
+}
+
+.cargando {
+    width: 3rem;
+    height: 3rem;
+}
+
+/* Partidas */
+.contador {
+    background-color: #eceef1;
+    color: #6b7380;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 2px 8px;
+    vertical-align: middle;
+}
+
+.partida {
+    background-color: #ffffff;
+    border: 1px solid #e2e5ea;
+    border-radius: 12px;
+    padding: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+.partida-ultima {
+    border: 2px solid #c8372d;
+}
+
+.insignia {
+    background-color: #fdeeed;
+    color: #c8372d;
+    border: 1px solid #f0a9a4;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 2px 8px;
+}
+
+.dato {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    padding: 8px 0;
+    border-top: 1px solid #e2e5ea;
+}
+
+.dato span {
+    color: #6b7380;
+}
+
+.partida .btn {
+    margin-top: auto;
+}
+
+.boton-borde {
+    background-color: #ffffff;
+    color: #1f2630;
+    border: 1px solid #e2e5ea;
+    border-radius: 8px;
+}
+
+.boton-borde:hover {
+    background-color: #f5f6f8;
+    border-color: #e2e5ea;
+    color: #1f2630;
+}
+
+/* Pokédex sin JavaScript */
+.marcar-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    background: none;
+    padding: 0;
+    font-size: 12px;
+    color: #6b7380;
+}
+
+.pk.c .marcar-btn {
+    color: #c8372d;
+}
+
+.caja-marca {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #adb5bd;
+    border-radius: 3px;
+    background-color: #ffffff;
+    color: #ffffff;
+    font-size: 10px;
+    line-height: 12px;
+    text-align: center;
+}
+
+.pk.c .caja-marca {
+    background-color: #c8372d;
+    border-color: #c8372d;
+}
+
+.panel-info {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    width: min(360px, 100%);
+    background-color: #ffffff;
+    padding: 20px;
+    overflow-y: auto;
+    z-index: 1045;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.25);
+}
+
+.panel-der {
+    right: 0;
+    border-left: 1px solid #e2e5ea;
+}
+
+.panel-izq {
+    left: 0;
+    border-right: 1px solid #e2e5ea;
+}
+
+.panel-info img.grande {
+    display: block;
+    margin: 0 auto;
+    width: 140px;
+    height: 140px;
+    image-rendering: pixelated;
+}
+
+.panel-info dt {
+    font-size: 13px;
+    color: #6b7380;
+    margin-top: 12px;
+}
+
+.panel-info dd {
+    margin: 2px 0 0;
+}
+
+.agregar {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 190px;
+    background-color: #c8372d;
+    color: #ffffff;
+    border-radius: 10px;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+}
+
+.agregar span {
+    font-size: 40px;
+    line-height: 1;
+}
+
+.agregar:hover {
+    background-color: #b0302a;
+    color: #ffffff;
+}
+
+.thumb img,
+.chip img,
+.panel-info img.grande {
+    object-fit: contain;
+    image-rendering: auto;
+}
+
+/* Celulares */
+@media (max-width: 576px) {
+    .titulo-pagina {
+        font-size: 28px;
+    }
+
+    .boton-grande {
+        font-size: 20px;
+    }
+}
